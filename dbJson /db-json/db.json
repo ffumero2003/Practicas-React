@@ -1,0 +1,44 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "title": "cambio de felipe",
+      "views": 1000
+    },
+    {
+      "id": "81e3",
+      "query": "\n    query IntrospectionQuery {\n      __schema {\n        \n        queryType { name }\n        mutationType { name }\n        subscriptionType { name }\n        types {\n          ...FullType\n        }\n        directives {\n          name\n          description\n          \n          locations\n          args {\n            ...InputValue\n          }\n        }\n      }\n    }\n\n    fragment FullType on __Type {\n      kind\n      name\n      description\n      \n      fields(includeDeprecated: true) {\n        name\n        description\n        args {\n          ...InputValue\n        }\n        type {\n          ...TypeRef\n        }\n        isDeprecated\n        deprecationReason\n      }\n      inputFields {\n        ...InputValue\n      }\n      interfaces {\n        ...TypeRef\n      }\n      enumValues(includeDeprecated: true) {\n        name\n        description\n        isDeprecated\n        deprecationReason\n      }\n      possibleTypes {\n        ...TypeRef\n      }\n    }\n\n    fragment InputValue on __InputValue {\n      name\n      description\n      type { ...TypeRef }\n      defaultValue\n      \n      \n    }\n\n    fragment TypeRef on __Type {\n      kind\n      name\n      ofType {\n        kind\n        name\n        ofType {\n          kind\n          name\n          ofType {\n            kind\n            name\n            ofType {\n              kind\n              name\n              ofType {\n                kind\n                name\n                ofType {\n                  kind\n                  name\n                  ofType {\n                    kind\n                    name\n                  }\n                }\n              }\n            }\n          }\n        }\n      }\n    }\n  "
+    },
+    {
+      "id": "3",
+      "title": "prueba de felipe",
+      "views": 0
+    }
+  ],
+  "comments": [
+    {
+      "id": "2",
+      "text": "Ejemplo de put comments felipe",
+      "postId": "4"
+    },
+    {
+      "id": "3",
+      "text": "Prueba comentario felipe",
+      "postId": "2"
+    }
+  ],
+  "profile": [
+    {
+      "name": "typicode",
+      "id": "0a7d"
+    },
+    {
+      "id": 2,
+      "name": "Felipe"
+    },
+    {
+      "id": 3,
+      "name": "Sergio"
+    }
+  ]
+}

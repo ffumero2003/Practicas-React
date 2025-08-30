@@ -1,0 +1,288 @@
+{
+  "libros": [
+    {
+      "id": "1",
+      "nombre": "Sapiens: De animales a dioses",
+      "subtitulo": "Una breve historia de la humanidad",
+      "autorId": 1,
+      "categoriasIds": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "2",
+      "nombre": "El hombre en busca de sentido",
+      "subtitulo": "Un psicólogo en un campo de concentración",
+      "autorId": 2,
+      "categoriasIds": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "3",
+      "nombre": "Cien años de soledad",
+      "subtitulo": "",
+      "autorId": 3,
+      "categoriasIds": [
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "4",
+      "nombre": "Los siete hábitos de la gente altamente efectiva",
+      "subtitulo": "Lecciones poderosas para el cambio personal",
+      "autorId": 4,
+      "categoriasIds": [
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "id": "5",
+      "nombre": "Breves respuestas a las grandes preguntas",
+      "subtitulo": "",
+      "autorId": 5,
+      "categoriasIds": [
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "id": "6",
+      "nombre": "1984",
+      "subtitulo": "",
+      "autorId": 6,
+      "categoriasIds": [
+        16,
+        17,
+        18
+      ]
+    },
+    {
+      "id": "7",
+      "nombre": "El código Da Vinci",
+      "subtitulo": "",
+      "autorId": 7,
+      "categoriasIds": [
+        19,
+        20,
+        21
+      ]
+    },
+    {
+      "id": "8",
+      "nombre": "El principito",
+      "subtitulo": "",
+      "autorId": 8,
+      "categoriasIds": [
+        22,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "9",
+      "nombre": "La sombra del viento",
+      "subtitulo": "",
+      "autorId": 9,
+      "categoriasIds": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "10",
+      "nombre": "Hábitos atómicos",
+      "subtitulo": "Cambios pequeños, resultados extraordinarios",
+      "autorId": 10,
+      "categoriasIds": [
+        6,
+        7,
+        8
+      ]
+    }
+  ],
+  "autores": [
+    {
+      "id": "1",
+      "nombre": "Yuval Noah Harari",
+      "nacionalidad": "Israelí",
+      "anio_nacimiento": 1976
+    },
+    {
+      "id": "2",
+      "nombre": "Viktor E. Frankl",
+      "nacionalidad": "Austríaco",
+      "anio_nacimiento": 1905
+    },
+    {
+      "id": "3",
+      "nombre": "Gabriel García Márquez",
+      "nacionalidad": "Colombiano",
+      "anio_nacimiento": 1927
+    },
+    {
+      "id": "4",
+      "nombre": "Stephen R. Covey",
+      "nacionalidad": "Estadounidense",
+      "anio_nacimiento": 1932
+    },
+    {
+      "id": "5",
+      "nombre": "Felipe Fumero",
+      "nacionalidad": "Aleman",
+      "anio_nacimiento": 1903
+    },
+    {
+      "id": "6",
+      "nombre": "George Orwell",
+      "nacionalidad": "Británico",
+      "anio_nacimiento": 1903
+    },
+    {
+      "id": "7",
+      "nombre": "Dan Brown",
+      "nacionalidad": "Estadounidense",
+      "anio_nacimiento": 1964
+    },
+    {
+      "id": "8",
+      "nombre": "Antoine de Saint-Exupéry",
+      "nacionalidad": "Francés",
+      "anio_nacimiento": 1900
+    },
+    {
+      "id": "9",
+      "nombre": "Carlos Ruiz Zafón",
+      "nacionalidad": "Español",
+      "anio_nacimiento": 1964
+    },
+    {
+      "id": 10,
+      "nombre": "James Clear",
+      "nacionalidad": "Estadounidense",
+      "anio_nacimiento": 1986
+    }
+  ],
+  "categorias": [
+    {
+      "id": "1",
+      "nombre": "Historia",
+      "descripcion": "Estudio y análisis de eventos pasados"
+    },
+    {
+      "id": "2",
+      "nombre": "Antropología",
+      "descripcion": "Estudio del ser humano y su evolución"
+    },
+    {
+      "id": "3",
+      "nombre": "Ensayo",
+      "descripcion": "Obra de reflexión y análisis"
+    },
+    {
+      "id": "4",
+      "nombre": "Psicología",
+      "descripcion": "Estudio del comportamiento y la mente"
+    },
+    {
+      "id": "5",
+      "nombre": "Filosofía",
+      "descripcion": "Reflexión sobre la existencia y el sentido"
+    },
+    {
+      "id": "6",
+      "nombre": "Superación personal",
+      "descripcion": "Motivación y crecimiento individual"
+    },
+    {
+      "id": 7,
+      "nombre": "Literatura latinoamericana",
+      "descripcion": "Obras literarias de autores latinoamericanos"
+    },
+    {
+      "id": 8,
+      "nombre": "Realismo mágico",
+      "descripcion": "Narrativa que mezcla elementos mágicos con la realidad"
+    },
+    {
+      "id":9,
+      "nombre": "Novela",
+      "descripcion": "Obra narrativa extensa"
+    },
+    {
+      "id": 10,
+      "nombre": "Liderazgo",
+      "descripcion": "Habilidades para guiar y motivar personas"
+    },
+    {
+      "id": 11,
+      "nombre": "Productividad",
+      "descripcion": "Estrategias para aprovechar mejor el tiempo y recursos"
+    },
+    {
+      "id": 12,
+      "nombre": "Desarrollo personal",
+      "descripcion": "Mejora continua de habilidades y actitudes"
+    },
+    {
+      "id":13,
+      "nombre": "Ciencia",
+      "descripcion": "Estudio sistemático del universo"
+    },
+    {
+      "id": 14,
+      "nombre": "Divulgación científica",
+      "descripcion": "Comunicación de conceptos científicos al público general"
+    },
+    {
+      "id": 16,
+      "nombre": "Distopía",
+      "descripcion": "Narrativa de sociedades opresivas o futuristas"
+    },
+    {
+      "id": 17,
+      "nombre": "Política",
+      "descripcion": "Temas relacionados con el poder y la organización social"
+    },
+    {
+      "id": 18,
+      "nombre": "Suspenso",
+      "descripcion": "Historias que generan tensión e intriga"
+    },
+    {
+      "id": 19,
+      "nombre": "Misterio",
+      "descripcion": "Narrativa que implica resolver enigmas"
+    },
+    {
+      "id": 20,
+      "nombre": "Infantil",
+      "descripcion": "Obras dirigidas a niños"
+    },
+    {
+      "id": 21,
+      "nombre": "Fábula",
+      "descripcion": "Relatos con enseñanzas y moralejas"
+    },
+    {
+      "id": 22,
+      "nombre": "Ficción histórica",
+      "descripcion": "Historias ambientadas en contextos históricos"
+    },
+    {
+      "id": 15,
+      "nombre": "Felipe Fumero",
+      "descripcion": "Historias ambientadas en contextos históricos"
+    }
+  ]
+}
